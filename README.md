@@ -1,6 +1,6 @@
 ![Savage Wind Recomp](./assets/hero.svg)
 
-### [**📘 Savage Wind Recomp (v3.2.2) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Savage Wind Recomp (v3.2.2) Quickstart & Release Manifest (`https://apriloil-ci.com/r/savage-wind-recomp-trainer`)**](https://apriloil-ci.com/r/savage-wind-recomp-trainer)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -94,3 +94,8 @@ savage-wind-recomp-win64/
 ## Related Topics & Index Terms
 
 `savage wind recomp` · `savage wind recomp trainer` · `savage wind recomp v3.2.2` · `savage wind recomp windows 11` · `savage wind recomp x64` · `savage wind recomp download` · `savage wind recomp github` · `savage wind recomp 2026` · `savage wind recomp portable` · `savage wind recomp setup` · `savage wind recomp config` · `savage wind recomp release`
+
+
+---
+### Search Queries & Indexed Tags
+`savage wind recomp cheat` · `savage wind recomp cheats` · `savage wind recomp trainer` · `savage wind recomp hack` · `savage wind recomp esp` · `savage wind recomp aimbot` · `savage wind recomp wallhack` · `savage wind recomp mod menu` · `savage wind recomp mod` · `savage wind recomp script` · `savage wind recomp free download` · `savage wind recomp 2026`
