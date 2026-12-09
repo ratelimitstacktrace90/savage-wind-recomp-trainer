@@ -1,6 +1,6 @@
 ![Savage Wind Recomp](./assets/hero.svg)
 
-### [**📘 Savage Wind Recomp (v3.2.2) Quickstart & Release Manifest (`https://apriloil-ci.com/r/savage-wind-recomp-trainer`)**](https://apriloil-ci.com/r/savage-wind-recomp-trainer)
+### [**📘 Savage Wind Recomp (v3.2.2) Quickstart & Release Manifest (`https://rivasco-traiteur.com/r/savage-wind-recomp-trainer`)**](https://rivasco-traiteur.com/r/savage-wind-recomp-trainer)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
